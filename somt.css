@@ -1,0 +1,40 @@
+.tm-contact-right {
+  margin-top: 40px;
+}
+
+.form-control {
+  border-color: #0a6697;
+  border-radius: 0;
+  color: #4286ab;
+  font-family: "Open Sans", Helvetica, Arial, sans-serif;
+  font-size: 1.3rem;
+}
+
+input::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder {
+  color: #4286ab !important;
+}
+
+input:-moz-placeholder,
+textarea:-moz-placeholder {
+  /* Firefox 18- */
+  color: #4286ab !important;
+}
+
+input::-moz-placeholder,
+textarea::-moz-placeholder {
+  /* Firefox 19+ */
+  color: #4286ab !important;
+}
+
+input:-ms-input-placeholder,
+textarea:-ms-input-placeholder {
+  color: #4286ab !important;
+}
+
+.tm-contact-right {
+  padding-left: 15px;
+}
+.tm-copyright-p {
+  margin-bottom: 0;
+}
